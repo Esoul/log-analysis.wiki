@@ -1,6 +1,6 @@
 # LOG ANALYSIS
-Create a custom charts from a data file.
+这是一个用来快速自定义图表配置，以实现自由分析任意类型日志的工具。
 
-1. Generate a config file by using the browser console and javascript.
-2. Copy config file and target data file in same folder.
-3. Config the gruntfile, then run the generateDiagram task.
+1. 打开index.html, 通过浏览器控制台加载数据源，结合浏览器控制台和javascript快速开发数据过滤器，产生一个图表配置文件.
+2. 将图表配置文件和目标日志文件放到同一个目录.
+3. 参照gruntfile文件构建图表生成任务，运行后获得最终图表页面。
